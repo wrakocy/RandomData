@@ -1,6 +1,6 @@
 # Wrak.RandomData — Copilot instructions
 
-Tiny, zero-dependency .NET class library that generates random test data via extension methods on `IRandomData`, accessed through the `RandomData.As` singleton (e.g. `RandomData.As.Int(1, 100)`). Multi-targets net6.0–net9.0. Published to NuGet as `Wrak.RandomData`.
+Tiny, zero-dependency .NET class library that generates random test data via extension methods on `IRandomData`, accessed through the `RandomData.As` singleton (e.g. `RandomData.As.Int(1, 100)`). Multi-targets net6.0–net11.0. Published to NuGet as `Wrak.RandomData`.
 
 ## Build & test
 
