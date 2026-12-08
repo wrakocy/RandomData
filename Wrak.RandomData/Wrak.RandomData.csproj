@@ -4,12 +4,12 @@
     <TargetFrameworks>net6.0;net7.0;net8.0;net9.0;net10.0;net11.0</TargetFrameworks>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <Version>4.2.0</Version>
+    <Version>4.2.1</Version>
     <Authors>William Rakocy</Authors>
-    <Title>A class library for generating simple random test data.</Title>
+    <Title>Tiny, extensible, zero-dependency random test data generator for .NET.</Title>
     <PackageId>Wrak.RandomData</PackageId>
     <Product>Wrak.RandomData</Product>
-    <Description>A class library for generating simple random test data.</Description>
+    <Description>Tiny, extensible, zero-dependency random test data generator for .NET.</Description>
     <PackageProjectUrl>https://github.com/wrakocy/RandomData</PackageProjectUrl>
     <PackageReadmeFile></PackageReadmeFile>
     <RepositoryUrl>https://github.com/wrakocy/RandomData</RepositoryUrl>
