@@ -11,7 +11,7 @@ A class library for generating simple random test data.
 1. Install NuGet package
 
 ```
-PM> Install-Package Wrak.RandomData
+dotnet add package Wrak.RandomData
 ```
 
 2. Add the following using statement:
