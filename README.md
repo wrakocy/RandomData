@@ -55,8 +55,8 @@ public static partial class RandomDataExtensions
 
 public void MyMethod()
 {
-    var result = RandomData.As.HappyOrSad();
-    Console.WriteLine($"Feeling {result} today!");
+    var result = RandomData.As.HeadsOrTails();
+    Console.WriteLine($"You got {result}!");
 }
 
 ```
