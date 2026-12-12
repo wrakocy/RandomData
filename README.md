@@ -45,9 +45,9 @@ var testDayOfWeek = RandomData.As.Enum<DayOfWeek>();
 
 public static partial class RandomDataExtensions
 {
-    public static string HappyOrSad(this IRandomData random)
+    public static string HeadsOrTails(this IRandomData _)
     {
-        return RandomData.As.Bool() ? "happy" : "sad";
+        return RandomData.As.Bool() ? "heads" : "tails";
     }
 }
 
